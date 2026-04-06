@@ -1,0 +1,7 @@
+{
+  "name": "PangcoBasagre",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
